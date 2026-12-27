@@ -1,0 +1,968 @@
+{
+  "1": {
+    "nameEn": "Sharpness",
+    "enumName": "Sharpness",
+    "categoryBits": 1,
+    "rarity": "Common"
+  },
+  "2": {
+    "nameEn": "Knockback",
+    "enumName": "Knockback",
+    "categoryBits": 1,
+    "rarity": "Common"
+  },
+  "3": {
+    "nameEn": "Looting",
+    "enumName": "Looting",
+    "categoryBits": 3,
+    "rarity": "Common"
+  },
+  "4": {
+    "nameEn": "Prospector",
+    "enumName": "Prospector",
+    "categoryBits": 11,
+    "rarity": "Common"
+  },
+  "5": {
+    "nameEn": "Fire Aspect",
+    "enumName": "FireAspect",
+    "categoryBits": 3,
+    "rarity": "Common"
+  },
+  "6": {
+    "nameEn": "Rampaging",
+    "enumName": "Rampaging",
+    "categoryBits": 1,
+    "rarity": "Common"
+  },
+  "7": {
+    "nameEn": "Exploding",
+    "enumName": "Exploding",
+    "categoryBits": 3,
+    "rarity": "Powerful"
+  },
+  "8": {
+    "nameEn": "Critical Hit",
+    "enumName": "CriticalHit",
+    "categoryBits": 3,
+    "rarity": "Powerful"
+  },
+  "9": {
+    "nameEn": "Freezing",
+    "enumName": "Freezing",
+    "categoryBits": 1,
+    "rarity": "Common"
+  },
+  "10": {
+    "nameEn": "Poison Cloud",
+    "enumName": "PoisonedMelee",
+    "categoryBits": 1,
+    "rarity": "Common"
+  },
+  "11": {
+    "nameEn": "Poison",
+    "enumName": "JunglePoisonMelee",
+    "categoryBits": 1,
+    "rarity": "Common"
+  },
+  "12": {
+    "nameEn": "Leeching",
+    "enumName": "Leeching",
+    "categoryBits": 1,
+    "rarity": "Common"
+  },
+  "13": {
+    "nameEn": "Aiding",
+    "enumName": "Aiding",
+    "categoryBits": 1,
+    "rarity": "Powerful"
+  },
+  "14": {
+    "nameEn": "Gravity",
+    "enumName": "GravityMelee",
+    "categoryBits": 1,
+    "rarity": "Powerful"
+  },
+  "15": {
+    "nameEn": "Enigma Resonator",
+    "enumName": "EnigmaResonatorMelee",
+    "categoryBits": 1,
+    "rarity": "Common"
+  },
+  "16": {
+    "nameEn": "Anima Conduit",
+    "enumName": "AnimaConduitMelee",
+    "categoryBits": 1,
+    "rarity": "Common"
+  },
+  "17": {
+    "nameEn": "Stunning",
+    "enumName": "Stunning",
+    "categoryBits": 1,
+    "rarity": "Common"
+  },
+  "18": {
+    "nameEn": "Cave Spider",
+    "enumName": "CaveSpiderPoisonEnchantment",
+    "categoryBits": 1,
+    "rarity": "Common"
+  },
+  "19": {
+    "nameEn": "Swirling",
+    "enumName": "Swirling",
+    "categoryBits": 1,
+    "rarity": "Powerful"
+  },
+  "20": {
+    "nameEn": "Smiting",
+    "enumName": "Smiting",
+    "categoryBits": 3,
+    "rarity": "Common"
+  },
+  "21": {
+    "nameEn": "Committed",
+    "enumName": "Committed",
+    "categoryBits": 3,
+    "rarity": "Common"
+  },
+  "22": {
+    "nameEn": "Soul Siphon",
+    "enumName": "SoulSiphon",
+    "categoryBits": 3,
+    "rarity": "Common"
+  },
+  "23": {
+    "nameEn": "Radiance",
+    "enumName": "RadianceMelee",
+    "categoryBits": 1,
+    "rarity": "Powerful"
+  },
+  "24": {
+    "nameEn": "Chains",
+    "enumName": "Chains",
+    "categoryBits": 1,
+    "rarity": "Common"
+  },
+  "25": {
+    "nameEn": "Thundering",
+    "enumName": "Thundering",
+    "categoryBits": 1,
+    "rarity": "Common"
+  },
+  "26": {
+    "nameEn": "Echo",
+    "enumName": "Echo",
+    "categoryBits": 1,
+    "rarity": "Common"
+  },
+  "27": {
+    "nameEn": "Shockwave",
+    "enumName": "Shockwave",
+    "categoryBits": 1,
+    "rarity": "Powerful"
+  },
+  "28": {
+    "nameEn": "Weakening",
+    "enumName": "Weakening",
+    "categoryBits": 3,
+    "rarity": "Common"
+  },
+  "29": {
+    "nameEn": "Busy Bee",
+    "enumName": "BusyBee",
+    "categoryBits": 1,
+    "rarity": "Common"
+  },
+  "30": {
+    "nameEn": "Dynamo",
+    "enumName": "DynamoMelee",
+    "categoryBits": 1,
+    "rarity": "Common"
+  },
+  "31": {
+    "nameEn": "Illager's Bane",
+    "enumName": "BaneOfIllagers",
+    "categoryBits": 1,
+    "rarity": "Common"
+  },
+  "32": {
+    "nameEn": "Rushdown",
+    "enumName": "Rushdown",
+    "categoryBits": 1,
+    "rarity": "Common"
+  },
+  "33": {
+    "nameEn": "Sponge Strike",
+    "enumName": "SpongeStrike",
+    "categoryBits": 1,
+    "rarity": "Common"
+  },
+  "34": {
+    "nameEn": "Heavyweight",
+    "enumName": "Heavyweight",
+    "categoryBits": 1,
+    "rarity": "Common"
+  },
+  "35": {
+    "nameEn": "Artifact Synergy",
+    "enumName": "DamageSynergy",
+    "categoryBits": 1,
+    "rarity": "Common"
+  },
+  "36": {
+    "nameEn": "Pain Cycle",
+    "enumName": "PainCycle",
+    "categoryBits": 1,
+    "rarity": "Common"
+  },
+  "37": {
+    "nameEn": "Guarding Strike",
+    "enumName": "GuardingStrike",
+    "categoryBits": 1,
+    "rarity": "Common"
+  },
+  "38": {
+    "nameEn": "Refreshment",
+    "enumName": "PotionThirstMelee",
+    "categoryBits": 1,
+    "rarity": "Powerful"
+  },
+  "39": {
+    "nameEn": "WitherEnchantmentMelee",
+    "enumName": "WitherEnchantmentMelee",
+    "categoryBits": 1,
+    "rarity": "Common"
+  },
+  "40": {
+    "nameEn": "Void Strike",
+    "enumName": "VoidTouchedMelee",
+    "categoryBits": 1,
+    "rarity": "Powerful"
+  },
+  "41": {
+    "nameEn": "Shared Pain",
+    "enumName": "SharedPain",
+    "categoryBits": 1,
+    "rarity": "Common"
+  },
+  "42": {
+    "nameEn": "Blind",
+    "enumName": "BlindMelee",
+    "categoryBits": 1,
+    "rarity": "Common"
+  },
+  "43": {
+    "nameEn": "Ambush",
+    "enumName": "Backstabber",
+    "categoryBits": 1,
+    "rarity": "Common"
+  },
+  "44": {
+    "nameEn": "Shadow Blast",
+    "enumName": "ShadowFlash",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "45": {
+    "nameEn": "Damage Counter",
+    "enumName": "DamageCounter",
+    "categoryBits": 64,
+    "rarity": "Common"
+  },
+  "46": {
+    "nameEn": "Shadow Surge",
+    "enumName": "ShadowFeast",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "47": {
+    "nameEn": "Tempo Theft",
+    "enumName": "TempoTheft",
+    "categoryBits": 2,
+    "rarity": "Powerful"
+  },
+  "48": {
+    "nameEn": "Alacrity Adjustment",
+    "enumName": "AlacrityAdjustment",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "49": {
+    "nameEn": "Bow's Boon",
+    "enumName": "BowsBoon",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "50": {
+    "nameEn": "Ricochet",
+    "enumName": "Ricochet",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "51": {
+    "nameEn": "Power",
+    "enumName": "Power",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "52": {
+    "nameEn": "Punch",
+    "enumName": "Punch",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "53": {
+    "nameEn": "Infinity",
+    "enumName": "Infinity",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "54": {
+    "nameEn": "Multishot",
+    "enumName": "MultiShot",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "55": {
+    "nameEn": "Piercing",
+    "enumName": "Piercing",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "56": {
+    "nameEn": "Projectile Counter",
+    "enumName": "ProjectileCounter",
+    "categoryBits": 64,
+    "rarity": "Common"
+  },
+  "57": {
+    "nameEn": "Chain Reaction",
+    "enumName": "ChainReaction",
+    "categoryBits": 2,
+    "rarity": "Powerful"
+  },
+  "58": {
+    "nameEn": "Gravity",
+    "enumName": "Gravity",
+    "categoryBits": 2,
+    "rarity": "Powerful"
+  },
+  "59": {
+    "nameEn": "Hunting Bow Enchantment",
+    "enumName": "HuntingBowEnchantment",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "60": {
+    "nameEn": "Enigma Resonator",
+    "enumName": "EnigmaResonatorRanged",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "61": {
+    "nameEn": "Anima Conduit",
+    "enumName": "AnimaConduitRanged",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "62": {
+    "nameEn": "Poison Cloud",
+    "enumName": "PoisonedRanged",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "63": {
+    "nameEn": "Poison",
+    "enumName": "JunglePoisonRanged",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "64": {
+    "nameEn": "Freezing Ranged",
+    "enumName": "FreezingRanged",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "65": {
+    "nameEn": "Rapid Fire",
+    "enumName": "RapidFire",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "66": {
+    "nameEn": "Supercharge",
+    "enumName": "Supercharge",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "67": {
+    "nameEn": "Bonus Shot",
+    "enumName": "BonusShot",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "68": {
+    "nameEn": "Unchanting",
+    "enumName": "Unchanting",
+    "categoryBits": 3,
+    "rarity": "Common"
+  },
+  "69": {
+    "nameEn": "Fuse Shot",
+    "enumName": "FuseShot",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "70": {
+    "nameEn": "Radiance Shot",
+    "enumName": "RadianceRanged",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "71": {
+    "nameEn": "Accelerate",
+    "enumName": "Accelerating",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "72": {
+    "nameEn": "Growing",
+    "enumName": "Growing",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "73": {
+    "nameEn": "Wild Rage",
+    "enumName": "WildRage",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "74": {
+    "nameEn": "Slow Bow Enchantment",
+    "enumName": "SlowBowEnchantment",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "75": {
+    "nameEn": "Dynamo",
+    "enumName": "DynamoRanged",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "76": {
+    "nameEn": "Burst Bowstring",
+    "enumName": "BurstBowstring",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "77": {
+    "nameEn": "ChargingAcceleration",
+    "enumName": "ChargingAcceleration",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "78": {
+    "nameEn": "CogCrossbowEnchantment",
+    "enumName": "CogCrossbowEnchantment",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "79": {
+    "nameEn": "Wind Bow Enchantment",
+    "enumName": "WindBowEnchantment",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "80": {
+    "nameEn": "Reliable Ricochet",
+    "enumName": "ReliableRicochet",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "81": {
+    "nameEn": "Overcharge",
+    "enumName": "MultiCharge",
+    "categoryBits": 2,
+    "rarity": "Powerful"
+  },
+  "82": {
+    "nameEn": "Refreshment",
+    "enumName": "PotionThirstRanged",
+    "categoryBits": 2,
+    "rarity": "Powerful"
+  },
+  "83": {
+    "nameEn": "Cooldown Shot",
+    "enumName": "CooldownShot",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "84": {
+    "nameEn": "Artifact Charge",
+    "enumName": "ArtifactCharge",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "85": {
+    "nameEn": "WitherEnchantmentRanged",
+    "enumName": "WitherEnchantmentRanged",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "86": {
+    "nameEn": "Shock Web",
+    "enumName": "ShockWeb",
+    "categoryBits": 2,
+    "rarity": "Powerful"
+  },
+  "87": {
+    "nameEn": "Void Strike",
+    "enumName": "VoidTouchedRanged",
+    "categoryBits": 2,
+    "rarity": "Powerful"
+  },
+  "88": {
+    "nameEn": "Shadow Shot",
+    "enumName": "ShadowShot",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "89": {
+    "nameEn": "Shadow Barb",
+    "enumName": "ShadowBarbRanged",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "90": {
+    "nameEn": "Levitation Shot",
+    "enumName": "LevitationShot",
+    "categoryBits": 2,
+    "rarity": "Powerful"
+  },
+  "91": {
+    "nameEn": "Dipping Poison",
+    "enumName": "DippingPoison",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "92": {
+    "nameEn": "Freezing",
+    "enumName": "FreezingAoe",
+    "categoryBits": 4,
+    "rarity": "Common"
+  },
+  "93": {
+    "nameEn": "Protection",
+    "enumName": "Protection",
+    "categoryBits": 8,
+    "rarity": "Powerful"
+  },
+  "94": {
+    "nameEn": "Cool Down",
+    "enumName": "Celerity",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "95": {
+    "nameEn": "Final Shout",
+    "enumName": "FinalShout",
+    "categoryBits": 8,
+    "rarity": "Powerful"
+  },
+  "96": {
+    "nameEn": "Deflect",
+    "enumName": "Deflecting",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "97": {
+    "nameEn": "Regeneration",
+    "enumName": "Regeneration",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "98": {
+    "nameEn": "Thorns",
+    "enumName": "Thorns",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "99": {
+    "nameEn": "Ancient Guardian Thorns",
+    "enumName": "AncientGuardianThorns",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "100": {
+    "nameEn": "Heals Allies",
+    "enumName": "Altruistic",
+    "categoryBits": 8,
+    "rarity": "Powerful"
+  },
+  "101": {
+    "nameEn": "Shielding",
+    "enumName": "Shielding",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "102": {
+    "nameEn": "Barrier",
+    "enumName": "Barrier",
+    "categoryBits": 8,
+    "rarity": "Powerful"
+  },
+  "103": {
+    "nameEn": "HuntingBowTaggedEnchantment",
+    "enumName": "HuntingBowTaggedEnchantment",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "104": {
+    "nameEn": "Recycler",
+    "enumName": "Recycler",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "105": {
+    "nameEn": "Chilling",
+    "enumName": "Chilling",
+    "categoryBits": 8,
+    "rarity": "Powerful"
+  },
+  "106": {
+    "nameEn": "Cowardice",
+    "enumName": "Cowardice",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "107": {
+    "nameEn": "Electrified",
+    "enumName": "Electrified",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "108": {
+    "nameEn": "Burning",
+    "enumName": "Burning",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "109": {
+    "nameEn": "Snowball",
+    "enumName": "Snowing",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "110": {
+    "nameEn": "Gravity Pulse",
+    "enumName": "GravityPulse",
+    "categoryBits": 8,
+    "rarity": "Powerful"
+  },
+  "111": {
+    "nameEn": "Fire Trail",
+    "enumName": "FireTrail",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "112": {
+    "nameEn": "Frenzied",
+    "enumName": "Frenzied",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "113": {
+    "nameEn": "Swiftfooted",
+    "enumName": "Swiftfooted",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "114": {
+    "nameEn": "Soul Speed",
+    "enumName": "SpiritSpeed",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "115": {
+    "nameEn": "Potion Barrier",
+    "enumName": "PotionFortification",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "116": {
+    "nameEn": "Food Reserves",
+    "enumName": "FoodReserves",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "117": {
+    "nameEn": "Surprise Gift",
+    "enumName": "SurpriseGift",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "118": {
+    "nameEn": "Double Damage",
+    "enumName": "DoubleDamage",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "119": {
+    "nameEn": "Fast Attack",
+    "enumName": "FastAttack",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "120": {
+    "nameEn": "Quick",
+    "enumName": "Quick",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "121": {
+    "nameEn": "Health Synergy",
+    "enumName": "HealthSynergy",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "122": {
+    "nameEn": "Speed Synergy",
+    "enumName": "SpeedSynergy",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "123": {
+    "nameEn": "Explorer",
+    "enumName": "Explorer",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "124": {
+    "nameEn": "Vessel Trail",
+    "enumName": "VesselTrail",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "125": {
+    "nameEn": "Slow Resistance",
+    "enumName": "SlowResistance",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "126": {
+    "nameEn": "Slow Immunity",
+    "enumName": "SlowImmunity",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "127": {
+    "nameEn": "Tumble Bee",
+    "enumName": "TumbleBee",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "128": {
+    "nameEn": "Bag Of Souls",
+    "enumName": "BagOfSouls",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "129": {
+    "nameEn": "Acrobat",
+    "enumName": "Acrobat",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "130": {
+    "nameEn": "Push Volume Immunity",
+    "enumName": "PushVolumeImmunity",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "131": {
+    "nameEn": "Wind Resistance",
+    "enumName": "WindResistance",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "132": {
+    "nameEn": "Wind Immunity",
+    "enumName": "WindImmunity",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "133": {
+    "nameEn": "Roll Charge",
+    "enumName": "RollCharge",
+    "categoryBits": 2,
+    "rarity": "Common"
+  },
+  "134": {
+    "nameEn": "Multi-Roll",
+    "enumName": "MultiDodge",
+    "categoryBits": 8,
+    "rarity": "Powerful"
+  },
+  "135": {
+    "nameEn": "Lucky Explorer",
+    "enumName": "EmeraldDivination",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "136": {
+    "nameEn": "Death Barter",
+    "enumName": "DeathBarter",
+    "categoryBits": 8,
+    "rarity": "Powerful"
+  },
+  "137": {
+    "nameEn": "Life Boost",
+    "enumName": "ResurrectionSurge",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "138": {
+    "nameEn": "Huge",
+    "enumName": "Huge",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "139": {
+    "nameEn": "Mob Resurrection Aura",
+    "enumName": "ResurrectSurroundingMobs",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "140": {
+    "nameEn": "Invisible",
+    "enumName": "Invisible",
+    "categoryBits": 8,
+    "rarity": "Powerful"
+  },
+  "141": {
+    "nameEn": "Poison Focus",
+    "enumName": "PoisonFocus",
+    "categoryBits": 8,
+    "rarity": "Powerful"
+  },
+  "142": {
+    "nameEn": "Fire Focus",
+    "enumName": "FireFocus",
+    "categoryBits": 8,
+    "rarity": "Powerful"
+  },
+  "143": {
+    "nameEn": "Soul Focus",
+    "enumName": "SoulFocus",
+    "categoryBits": 8,
+    "rarity": "Powerful"
+  },
+  "144": {
+    "nameEn": "Lightning Focus",
+    "enumName": "LightningFocus",
+    "categoryBits": 8,
+    "rarity": "Powerful"
+  },
+  "145": {
+    "nameEn": "Rush",
+    "enumName": "Flee",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "146": {
+    "nameEn": "Beast Surge",
+    "enumName": "BeastSurge",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "147": {
+    "nameEn": "Beast Burst",
+    "enumName": "BeastBurst",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "148": {
+    "nameEn": "Beast Boss",
+    "enumName": "BeastBoss",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "149": {
+    "nameEn": "Reckless",
+    "enumName": "Reckless",
+    "categoryBits": 8,
+    "rarity": "Powerful"
+  },
+  "150": {
+    "nameEn": "Current Immunity",
+    "enumName": "CurrentImmunity",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "151": {
+    "nameEn": "Current Resistance",
+    "enumName": "CurrentResistance",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "152": {
+    "nameEn": "Thrive Under Pressure",
+    "enumName": "ThriveUnderPressure",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "153": {
+    "nameEn": "Void Blast",
+    "enumName": "VoidBlast",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "154": {
+    "nameEn": "Shulker Sentry",
+    "enumName": "ShulkerSentry",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "155": {
+    "nameEn": "Luck Of The Sea",
+    "enumName": "LuckOfTheSea",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "156": {
+    "nameEn": "Underwater Immunity",
+    "enumName": "UnderwaterImmunity",
+    "categoryBits": 8,
+    "rarity": "Common"
+  },
+  "157": {
+    "nameEn": "PlayerIdle",
+    "enumName": "PlayerIdle",
+    "categoryBits": 64,
+    "rarity": "Common"
+  },
+  "158": {
+    "nameEn": "BardIdle",
+    "enumName": "BardIdle",
+    "categoryBits": 64,
+    "rarity": "Common"
+  },
+  "159": {
+    "nameEn": "BardUnique1Idle",
+    "enumName": "BardUnique1Idle",
+    "categoryBits": 64,
+    "rarity": "Common"
+  },
+  "160": {
+    "nameEn": "PassiveRegen",
+    "enumName": "PassiveRegen",
+    "categoryBits": 64,
+    "rarity": "Common"
+  },
+  "161": {
+    "nameEn": "Void Strike Immunity",
+    "enumName": "VoidStrikeImmunity",
+    "categoryBits": 8,
+    "rarity": "Common"
+  }
+}

@@ -1,0 +1,1078 @@
+{
+  "3089": {
+    "name": "Sword",
+    "category": "Melee"
+  },
+  "3096": {
+    "name": "Sword_Unique1",
+    "category": "Melee"
+  },
+  "3103": {
+    "name": "Sword_Unique2",
+    "category": "Melee"
+  },
+  "3110": {
+    "name": "Sword_Spooky1",
+    "category": "Melee"
+  },
+  "3117": {
+    "name": "Katana",
+    "category": "Melee"
+  },
+  "3124": {
+    "name": "Katana_Unique1",
+    "category": "Melee"
+  },
+  "3131": {
+    "name": "Katana_Unique2",
+    "category": "Melee"
+  },
+  "3138": {
+    "name": "Spear",
+    "category": "Melee"
+  },
+  "3145": {
+    "name": "Spear_Unique1",
+    "category": "Melee"
+  },
+  "3152": {
+    "name": "Spear_Unique2",
+    "category": "Melee"
+  },
+  "3159": {
+    "name": "Spear_spooky2",
+    "category": "Melee"
+  },
+  "3166": {
+    "name": "Rapier",
+    "category": "Melee"
+  },
+  "3173": {
+    "name": "Rapier_Unique1",
+    "category": "Melee"
+  },
+  "3180": {
+    "name": "Rapier_Unique2",
+    "category": "Melee"
+  },
+  "3187": {
+    "name": "Claymore",
+    "category": "Melee"
+  },
+  "3194": {
+    "name": "Claymore_Unique1",
+    "category": "Melee"
+  },
+  "3208": {
+    "name": "Claymore_Unique3",
+    "category": "Melee"
+  },
+  "3215": {
+    "name": "Claymore_Winter1",
+    "category": "Melee"
+  },
+  "3222": {
+    "name": "ObsidianClaymore",
+    "category": "Melee"
+  },
+  "3229": {
+    "name": "ObsidianClaymore_Unique1",
+    "category": "Melee"
+  },
+  "3236": {
+    "name": "Sickles",
+    "category": "Melee"
+  },
+  "3243": {
+    "name": "Sickles_Unique1",
+    "category": "Melee"
+  },
+  "3250": {
+    "name": "Sickles_Unique2",
+    "category": "Melee"
+  },
+  "3257": {
+    "name": "Gauntlets",
+    "category": "Melee"
+  },
+  "3264": {
+    "name": "Gauntlets_Unique1",
+    "category": "Melee"
+  },
+  "3271": {
+    "name": "Gauntlets_Unique2",
+    "category": "Melee"
+  },
+  "3278": {
+    "name": "Gauntlets_Unique3",
+    "category": "Melee"
+  },
+  "3285": {
+    "name": "Battlestaff_Unique1",
+    "category": "Melee"
+  },
+  "3292": {
+    "name": "Battlestaff_Unique2",
+    "category": "Melee"
+  },
+  "3299": {
+    "name": "Battlestaff_Unique2",
+    "category": "Melee"
+  },
+  "3306": {
+    "name": "Glaive",
+    "category": "Melee"
+  },
+  "3313": {
+    "name": "Glaive_Unique1",
+    "category": "Melee"
+  },
+  "3320": {
+    "name": "Glaive_Unique2",
+    "category": "Melee"
+  },
+  "3327": {
+    "name": "Glaive_Spooky2",
+    "category": "Melee"
+  },
+  "3334": {
+    "name": "DoubleAxe",
+    "category": "Melee"
+  },
+  "3341": {
+    "name": "DoubleAxe_Unique1",
+    "category": "Melee"
+  },
+  "3348": {
+    "name": "DoubleAxe_Unique2",
+    "category": "Melee"
+  },
+  "3355": {
+    "name": "Whip",
+    "category": "Melee"
+  },
+  "3362": {
+    "name": "Whip_Unique1",
+    "category": "Melee"
+  },
+  "3369": {
+    "name": "Daggers",
+    "category": "Melee"
+  },
+  "3376": {
+    "name": "Daggers_Unique1",
+    "category": "Melee"
+  },
+  "3383": {
+    "name": "Daggers_Unique2",
+    "category": "Melee"
+  },
+  "3390": {
+    "name": "Daggers_Unique3",
+    "category": "Melee"
+  },
+  "3397": {
+    "name": "Chainsword",
+    "category": "Melee"
+  },
+  "3404": {
+    "name": "Chainsword_Unique1",
+    "category": "Melee"
+  },
+  "3411": {
+    "name": "VoidTouchedBlades",
+    "category": "Melee"
+  },
+  "3418": {
+    "name": "VoidTouchedBlades_Unique1",
+    "category": "Melee"
+  },
+  "3425": {
+    "name": "Backstabber",
+    "category": "Melee"
+  },
+  "3432": {
+    "name": "Backstabber_Unique1",
+    "category": "Melee"
+  },
+  "3439": {
+    "name": "Cutlass",
+    "category": "Melee"
+  },
+  "3446": {
+    "name": "Cutlass_Unique1",
+    "category": "Melee"
+  },
+  "3453": {
+    "name": "Cutlass_Unique2",
+    "category": "Melee"
+  },
+  "3460": {
+    "name": "Cutlass_Year1",
+    "category": "Melee"
+  },
+  "3467": {
+    "name": "Boneclub",
+    "category": "Melee"
+  },
+  "3474": {
+    "name": "Boneclub_Unique1",
+    "category": "Melee"
+  },
+  "3481": {
+    "name": "Mace",
+    "category": "Melee"
+  },
+  "3488": {
+    "name": "Mace_Unique1",
+    "category": "Melee"
+  },
+  "3495": {
+    "name": "Mace_Unique2",
+    "category": "Melee"
+  },
+  "3502": {
+    "name": "Mace_Unique2",
+    "category": "Melee"
+  },
+  "3509": {
+    "name": "Pickaxe",
+    "category": "Melee"
+  },
+  "3523": {
+    "name": "Axe",
+    "category": "Melee"
+  },
+  "3530": {
+    "name": "Firebrand",
+    "category": "Melee"
+  },
+  "3537": {
+    "name": "Axe_Unique2",
+    "category": "Melee"
+  },
+  "3544": {
+    "name": "Hammer",
+    "category": "Melee"
+  },
+  "3551": {
+    "name": "Hammer_Unique1",
+    "category": "Melee"
+  },
+  "3558": {
+    "name": "Hammer_Unique2",
+    "category": "Melee"
+  },
+  "3565": {
+    "name": "SkeletonHammer",
+    "category": "Melee"
+  },
+  "3572": {
+    "name": "SoulScythe",
+    "category": "Melee"
+  },
+  "3579": {
+    "name": "SoulScythe_Unique1",
+    "category": "Melee"
+  },
+  "3586": {
+    "name": "SoulScythe_Unique2",
+    "category": "Melee"
+  },
+  "3593": {
+    "name": "SoulScythe_Spooky2",
+    "category": "Melee"
+  },
+  "3600": {
+    "name": "SoulKnife",
+    "category": "Melee"
+  },
+  "3607": {
+    "name": "SoulKnife_Unique1",
+    "category": "Melee"
+  },
+  "3614": {
+    "name": "SoulKnife_Unique2",
+    "category": "Melee"
+  },
+  "3621": {
+    "name": "TempestKnife",
+    "category": "Melee"
+  },
+  "3628": {
+    "name": "TempestKnife_Unique1",
+    "category": "Melee"
+  },
+  "3635": {
+    "name": "TempestKnife_Unique2",
+    "category": "Melee"
+  },
+  "3642": {
+    "name": "CoralBlade",
+    "category": "Melee"
+  },
+  "3649": {
+    "name": "CoralBlade_Unique1",
+    "category": "Melee"
+  },
+  "3656": {
+    "name": "Anchor",
+    "category": "Melee"
+  },
+  "3663": {
+    "name": "Anchor_Unique1",
+    "category": "Melee"
+  },
+  "3670": {
+    "name": "Bow",
+    "category": "Ranged"
+  },
+  "3677": {
+    "name": "Bow_Spooky1",
+    "category": "Ranged"
+  },
+  "3684": {
+    "name": "Bow_Unique1",
+    "category": "Ranged"
+  },
+  "3691": {
+    "name": "Bow_Unique2",
+    "category": "Ranged"
+  },
+  "3698": {
+    "name": "Trickbow",
+    "category": "Ranged"
+  },
+  "3705": {
+    "name": "Trickbow_Unique1",
+    "category": "Ranged"
+  },
+  "3712": {
+    "name": "Trickbow_Unique2",
+    "category": "Ranged"
+  },
+  "3719": {
+    "name": "Trickbow_Year1",
+    "category": "Ranged"
+  },
+  "3726": {
+    "name": "Shortbow",
+    "category": "Ranged"
+  },
+  "3733": {
+    "name": "Shortbow_Unique1",
+    "category": "Ranged"
+  },
+  "3740": {
+    "name": "Shortbow_Unique2",
+    "category": "Ranged"
+  },
+  "3747": {
+    "name": "Shortbow_Unique3",
+    "category": "Ranged"
+  },
+  "3754": {
+    "name": "Longbow",
+    "category": "Ranged"
+  },
+  "3761": {
+    "name": "Longbow_Unique1",
+    "category": "Ranged"
+  },
+  "3768": {
+    "name": "Longbow (Unique)",
+    "category": "Ranged"
+  },
+  "3775": {
+    "name": "Hunting Bow",
+    "category": "Ranged"
+  },
+  "3782": {
+    "name": "HuntingBow_Unique1",
+    "category": "Ranged"
+  },
+  "3789": {
+    "name": "HuntingBow_Unique2",
+    "category": "Ranged"
+  },
+  "3796": {
+    "name": "HuntingBow_Unique3",
+    "category": "Ranged"
+  },
+  "3803": {
+    "name": "SoulBow",
+    "category": "Ranged"
+  },
+  "3810": {
+    "name": "SoulBow_Unique1",
+    "category": "Ranged"
+  },
+  "3817": {
+    "name": "SoulBow_Unique2",
+    "category": "Ranged"
+  },
+  "3824": {
+    "name": "TwistingVineBow",
+    "category": "Ranged"
+  },
+  "3831": {
+    "name": "TwistingVineBow_Unique1",
+    "category": "Ranged"
+  },
+  "3838": {
+    "name": "SoulBow_Winter1",
+    "category": "Ranged"
+  },
+  "3845": {
+    "name": "Powerbow",
+    "category": "Ranged"
+  },
+  "3852": {
+    "name": "Powerbow_Unique1",
+    "category": "Ranged"
+  },
+  "3859": {
+    "name": "Powerbow_Unique2",
+    "category": "Ranged"
+  },
+  "3866": {
+    "name": "PowerBow_Spooky2",
+    "category": "Ranged"
+  },
+  "3873": {
+    "name": "CogCrossbow",
+    "category": "Ranged"
+  },
+  "3880": {
+    "name": "CogCrossbow_Unique1",
+    "category": "Ranged"
+  },
+  "3887": {
+    "name": "Crossbow",
+    "category": "Ranged"
+  },
+  "3894": {
+    "name": "Crossbow",
+    "category": "Ranged"
+  },
+  "3901": {
+    "name": "Crossbow (Unique)",
+    "category": "Ranged"
+  },
+  "3915": {
+    "name": "BatCrossbow",
+    "category": "Ranged"
+  },
+  "3922": {
+    "name": "HeavyCrossbow",
+    "category": "Ranged"
+  },
+  "3929": {
+    "name": "HeavyCrossbow_Unique1",
+    "category": "Ranged"
+  },
+  "3936": {
+    "name": "HeavyCrossbow_Unique2",
+    "category": "Ranged"
+  },
+  "3943": {
+    "name": "RapidCrossbow",
+    "category": "Ranged"
+  },
+  "3950": {
+    "name": "RapidCrossbow_Unique1",
+    "category": "Ranged"
+  },
+  "3957": {
+    "name": "RapidCrossbow_Unique2",
+    "category": "Ranged"
+  },
+  "3964": {
+    "name": "ScatterCrossbow",
+    "category": "Ranged"
+  },
+  "3971": {
+    "name": "ScatterCrossbow_Unique1",
+    "category": "Ranged"
+  },
+  "3978": {
+    "name": "ScatterCrossbow_Unique2",
+    "category": "Ranged"
+  },
+  "3985": {
+    "name": "BurstCrossbow",
+    "category": "Ranged"
+  },
+  "3992": {
+    "name": "BurstCrossbow_Unique1",
+    "category": "Ranged"
+  },
+  "3999": {
+    "name": "BurstCrossbow_Unique2",
+    "category": "Ranged"
+  },
+  "4006": {
+    "name": "DualCrossbows",
+    "category": "Ranged"
+  },
+  "4013": {
+    "name": "DualCrossbows_Unique1",
+    "category": "Ranged"
+  },
+  "4020": {
+    "name": "DualCrossbows_Unique2",
+    "category": "Ranged"
+  },
+  "4027": {
+    "name": "SoulCrossbow",
+    "category": "Ranged"
+  },
+  "4034": {
+    "name": "SoulCrossbow_Unique1",
+    "category": "Ranged"
+  },
+  "4041": {
+    "name": "SoulCrossbow_Unique2",
+    "category": "Ranged"
+  },
+  "4048": {
+    "name": "ExplodingCrossbow",
+    "category": "Ranged"
+  },
+  "4055": {
+    "name": "ExplodingCrossbow_Unique1",
+    "category": "Ranged"
+  },
+  "4062": {
+    "name": "ExplodingCrossbow_Unique2",
+    "category": "Ranged"
+  },
+  "4069": {
+    "name": "ShadowCrossbow",
+    "category": "Ranged"
+  },
+  "4076": {
+    "name": "ShadowCrossbow_Unique1",
+    "category": "Ranged"
+  },
+  "4083": {
+    "name": "SlowBow",
+    "category": "Ranged"
+  },
+  "4090": {
+    "name": "SlowBow_Unique1",
+    "category": "Ranged"
+  },
+  "4097": {
+    "name": "SlowBow_Spooky2",
+    "category": "Ranged"
+  },
+  "4104": {
+    "name": "WindBow",
+    "category": "Ranged"
+  },
+  "4111": {
+    "name": "WindBow_Unique1",
+    "category": "Ranged"
+  },
+  "4118": {
+    "name": "WindBow_Unique2",
+    "category": "Ranged"
+  },
+  "4125": {
+    "name": "BubbleBow",
+    "category": "Ranged"
+  },
+  "4132": {
+    "name": "BubbleBow_Unique1",
+    "category": "Ranged"
+  },
+  "4139": {
+    "name": "BubbleBow_Spooky2",
+    "category": "Ranged"
+  },
+  "4146": {
+    "name": "HarpoonCrossbow",
+    "category": "Ranged"
+  },
+  "4153": {
+    "name": "HarpoonCrossbow_Unique1",
+    "category": "Ranged"
+  },
+  "4160": {
+    "name": "VoidBow",
+    "category": "Ranged"
+  },
+  "4167": {
+    "name": "VoidBow_Unique1",
+    "category": "Ranged"
+  },
+  "4174": {
+    "name": "CowardsArmor",
+    "category": "Armor"
+  },
+  "4188": {
+    "name": "ReinforcedMail",
+    "category": "Armor"
+  },
+  "4195": {
+    "name": "ReinforcedMail_Unique1",
+    "category": "Armor"
+  },
+  "4202": {
+    "name": "BeenestArmor",
+    "category": "Armor"
+  },
+  "4209": {
+    "name": "WolfArmor_Unique2",
+    "category": "Armor"
+  },
+  "4216": {
+    "name": "WolfArmor_Unique1",
+    "category": "Armor"
+  },
+  "4223": {
+    "name": "PiglinArmor",
+    "category": "Armor"
+  },
+  "4230": {
+    "name": "PiglinArmor_Unique1",
+    "category": "Armor"
+  },
+  "4237": {
+    "name": "BeenestArmor_Unique1",
+    "category": "Armor"
+  },
+  "4244": {
+    "name": "ScaleMail",
+    "category": "Armor"
+  },
+  "4251": {
+    "name": "ScaleMail_Unique1",
+    "category": "Armor"
+  },
+  "4258": {
+    "name": "GhostArmor",
+    "category": "Armor"
+  },
+  "4265": {
+    "name": "GhostArmor_Unique1",
+    "category": "Armor"
+  },
+  "4272": {
+    "name": "GhostArmor_Spooky2",
+    "category": "Armor"
+  },
+  "4279": {
+    "name": "Evocation Robe",
+    "category": "Armor"
+  },
+  "4286": {
+    "name": "EvocationRobe_Unique1",
+    "category": "Armor"
+  },
+  "4293": {
+    "name": "EvocationRobe_Unique2",
+    "category": "Armor"
+  },
+  "4300": {
+    "name": "ArchersStrappings",
+    "category": "Armor"
+  },
+  "4307": {
+    "name": "ArchersStrappings_Unique1",
+    "category": "Armor"
+  },
+  "4314": {
+    "name": "AssassinArmor",
+    "category": "Armor"
+  },
+  "4321": {
+    "name": "AssassinArmor_Unique1",
+    "category": "Armor"
+  },
+  "4328": {
+    "name": "BattleRobe",
+    "category": "Armor"
+  },
+  "4335": {
+    "name": "BattleRobe_Unique1",
+    "category": "Armor"
+  },
+  "4342": {
+    "name": "DarkArmor",
+    "category": "Armor"
+  },
+  "4349": {
+    "name": "DarkArmor_Unique1",
+    "category": "Armor"
+  },
+  "4356": {
+    "name": "SquidArmor",
+    "category": "Armor"
+  },
+  "4363": {
+    "name": "SproutArmor_Unique1",
+    "category": "Armor"
+  },
+  "4370": {
+    "name": "SproutArmor",
+    "category": "Armor"
+  },
+  "4377": {
+    "name": "SpelunkersArmor_Year1",
+    "category": "Armor"
+  },
+  "4384": {
+    "name": "ChampionsArmor",
+    "category": "Armor"
+  },
+  "4391": {
+    "name": "ChampionsArmor_Unique1",
+    "category": "Armor"
+  },
+  "4398": {
+    "name": "Mercenary Armor",
+    "category": "Armor"
+  },
+  "4405": {
+    "name": "MercenaryArmor_Unique1",
+    "category": "Armor"
+  },
+  "4412": {
+    "name": "MercenaryArmor_Spooky1",
+    "category": "Armor"
+  },
+  "4419": {
+    "name": "MercenaryArmor_Spooky2",
+    "category": "Armor"
+  },
+  "4426": {
+    "name": "GrimArmour",
+    "category": "Armor"
+  },
+  "4433": {
+    "name": "GrimArmor_Unique1",
+    "category": "Armor"
+  },
+  "4440": {
+    "name": "GrimArmor_Spooky2",
+    "category": "Armor"
+  },
+  "4447": {
+    "name": "PhantomArmor",
+    "category": "Armor"
+  },
+  "4454": {
+    "name": "PhantomArmor_Unique1",
+    "category": "Armor"
+  },
+  "4461": {
+    "name": "FullPlateArmor",
+    "category": "Armor"
+  },
+  "4468": {
+    "name": "FullPlateArmor_Unique1",
+    "category": "Armor"
+  },
+  "4475": {
+    "name": "FullPlateArmor_Spooky2",
+    "category": "Armor"
+  },
+  "4482": {
+    "name": "Speluncker Armor",
+    "category": "Armor"
+  },
+  "4489": {
+    "name": "SpelunkersArmor_Unique1",
+    "category": "Armor"
+  },
+  "4496": {
+    "name": "WolfArmor_Winter1",
+    "category": "Armor"
+  },
+  "4503": {
+    "name": "SoulRobe",
+    "category": "Armor"
+  },
+  "4510": {
+    "name": "SoulRobe_Unique1",
+    "category": "Armor"
+  },
+  "4517": {
+    "name": "MysteryArmor",
+    "category": "Armor"
+  },
+  "4531": {
+    "name": "OcelotArmor",
+    "category": "Armor"
+  },
+  "4538": {
+    "name": "OcelotArmor_Unique1",
+    "category": "Armor"
+  },
+  "4545": {
+    "name": "SnowArmor",
+    "category": "Armor"
+  },
+  "4552": {
+    "name": "SnowArmor_Unique1",
+    "category": "Armor"
+  },
+  "4559": {
+    "name": "ClimbingGear",
+    "category": "Armor"
+  },
+  "4566": {
+    "name": "ClimbingGear_Unique1",
+    "category": "Armor"
+  },
+  "4573": {
+    "name": "ClimbingGear_Unique2",
+    "category": "Armor"
+  },
+  "4580": {
+    "name": "EmeraldArmor",
+    "category": "Armor"
+  },
+  "4587": {
+    "name": "EmeraldArmor_Unique1",
+    "category": "Armor"
+  },
+  "4594": {
+    "name": "EmeraldArmor_Unique2",
+    "category": "Armor"
+  },
+  "4601": {
+    "name": "WolfArmor",
+    "category": "Armor"
+  },
+  "4608": {
+    "name": "TurtleArmor_Unique1",
+    "category": "Armor"
+  },
+  "4615": {
+    "name": "TurtleArmor",
+    "category": "Armor"
+  },
+  "4622": {
+    "name": "SquidArmor_Unique1",
+    "category": "Armor"
+  },
+  "4629": {
+    "name": "ShulkerArmor",
+    "category": "Armor"
+  },
+  "4636": {
+    "name": "ShulkerArmor_Unique1",
+    "category": "Armor"
+  },
+  "4643": {
+    "name": "Bard's Garb",
+    "category": "Armor"
+  },
+  "4650": {
+    "name": "BardsGarb_Unique1",
+    "category": "Armor"
+  },
+  "4657": {
+    "name": "EndRobes",
+    "category": "Armor"
+  },
+  "4664": {
+    "name": "EndRobes_Unique1",
+    "category": "Armor"
+  },
+  "4671": {
+    "name": "NatureArmor",
+    "category": "Armor"
+  },
+  "4678": {
+    "name": "NatureArmor_Unique1",
+    "category": "Armor"
+  },
+  "4685": {
+    "name": "Arrow",
+    "category": "Artifact/Consumable"
+  },
+  "4741": {
+    "name": "Fireworks Arrow",
+    "category": "Artifact/Consumable"
+  },
+  "4748": {
+    "name": "Harvester",
+    "category": "Artifact/Consumable"
+  },
+  "4762": {
+    "name": "CorruptedSeeds",
+    "category": "Artifact/Consumable"
+  },
+  "4769": {
+    "name": "IceWand",
+    "category": "Artifact/Consumable"
+  },
+  "4776": {
+    "name": "GongOfWeakening",
+    "category": "Artifact/Consumable"
+  },
+  "4783": {
+    "name": "LightFeather",
+    "category": "Artifact/Consumable"
+  },
+  "4790": {
+    "name": "Wind Horn",
+    "category": "Artifact/Consumable"
+  },
+  "4797": {
+    "name": "BootsOfSwiftness",
+    "category": "Artifact/Consumable"
+  },
+  "4804": {
+    "name": "GhostCloak",
+    "category": "Artifact/Consumable"
+  },
+  "4811": {
+    "name": "Fishing Rod",
+    "category": "Artifact/Consumable"
+  },
+  "4818": {
+    "name": "Death Cap Mushroom",
+    "category": "Artifact/Consumable"
+  },
+  "4825": {
+    "name": "ShockPowder",
+    "category": "Artifact/Consumable"
+  },
+  "4832": {
+    "name": "IronHideAmulet",
+    "category": "Artifact/Consumable"
+  },
+  "4839": {
+    "name": "TastyBone",
+    "category": "Artifact/Consumable"
+  },
+  "4846": {
+    "name": "WonderfulWheat",
+    "category": "Artifact/Consumable"
+  },
+  "4853": {
+    "name": "GolemKit",
+    "category": "Artifact/Consumable"
+  },
+  "4860": {
+    "name": "LoveMedallion",
+    "category": "Artifact/Consumable"
+  },
+  "4867": {
+    "name": "CorruptedBeacon",
+    "category": "Artifact/Consumable"
+  },
+  "4874": {
+    "name": "CorruptedBeacon_Spooky1",
+    "category": "Artifact/Consumable"
+  },
+  "4881": {
+    "name": "LightningRod",
+    "category": "Artifact/Consumable"
+  },
+  "4888": {
+    "name": "SoulHealer",
+    "category": "Artifact/Consumable"
+  },
+  "4895": {
+    "name": "TotemOfShielding",
+    "category": "Artifact/Consumable"
+  },
+  "4916": {
+    "name": "TotemOfRegeneration",
+    "category": "Artifact/Consumable"
+  },
+  "4923": {
+    "name": "TotemOfCasting",
+    "category": "Artifact/Consumable"
+  },
+  "4930": {
+    "name": "FlamingQuiver",
+    "category": "Artifact/Consumable"
+  },
+  "4937": {
+    "name": "TormentQuiver",
+    "category": "Artifact/Consumable"
+  },
+  "4944": {
+    "name": "ThunderingQuiver",
+    "category": "Artifact/Consumable"
+  },
+  "4951": {
+    "name": "SoulLantern",
+    "category": "Artifact/Consumable"
+  },
+  "4958": {
+    "name": "BeeNest",
+    "category": "Artifact/Consumable"
+  },
+  "4965": {
+    "name": "RainbowGrass",
+    "category": "Artifact/Consumable"
+  },
+  "4972": {
+    "name": "SatchelOfTheElements",
+    "category": "Artifact/Consumable"
+  },
+  "4979": {
+    "name": "EnchantersTome",
+    "category": "Artifact/Consumable"
+  },
+  "4986": {
+    "name": "ChargedRedstoneMines",
+    "category": "Artifact/Consumable"
+  },
+  "4993": {
+    "name": "NetherWartSporeGrenade",
+    "category": "Artifact/Consumable"
+  },
+  "5007": {
+    "name": "LostEvocation",
+    "category": "Artifact/Consumable"
+  },
+  "5014": {
+    "name": "SpinWheel",
+    "category": "Artifact/Consumable"
+  },
+  "5021": {
+    "name": "UpdraftTome",
+    "category": "Artifact/Consumable"
+  },
+  "5028": {
+    "name": "GuardianEye",
+    "category": "Artifact/Consumable"
+  },
+  "5042": {
+    "name": "SatchelofNeed",
+    "category": "Artifact/Consumable"
+  },
+  "5049": {
+    "name": "HeavyHarpoonQuiver",
+    "category": "Artifact/Consumable"
+  },
+  "5056": {
+    "name": "ShadowSplinter",
+    "category": "Artifact/Consumable"
+  },
+  "5063": {
+    "name": "TomeOfDuplication",
+    "category": "Artifact/Consumable"
+  },
+  "5070": {
+    "name": "VoidQuiver",
+    "category": "Artifact/Consumable"
+  },
+  "5077": {
+    "name": "MobMasher",
+    "category": "Artifact/Consumable"
+  },
+  "5280": {
+    "name": "Health Potion",
+    "category": "Artifact/Consumable"
+  }
+}
